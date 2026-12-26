@@ -9,5 +9,4 @@ public class ArchitectFinanceApplication {
     public static void main(String[] args) {
         SpringApplication.run(ArchitectFinanceApplication.class, args);
     }
-
 }
